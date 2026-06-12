@@ -1,0 +1,1 @@
+# QuaTeX Configuration Package
